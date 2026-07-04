@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>张三 | 全栈开发工程师</title>
+  <meta name="description" content="张三 - 全栈开发工程师个人作品集，展示项目、技能与经验" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+  <!-- 引入样式表 -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- 引入 Font Awesome 图标库 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- 引入 Google Fonts - Inter 字体，与 Apple/Linear 风格匹配 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== 导航栏 ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Logo / 品牌标识 -->
+      <a href="#hero" class="logo">
+        <span class="logo-text">Portfolio</span>
+      </a>
+      <!-- 导航链接 -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#hero" class="nav-link active">首页</a>
+        <a href="#about" class="nav-link">关于</a>
+        <a href="#skills" class="nav-link">技能</a>
+        <a href="#projects" class="nav-link">项目</a>
+        <a href="#resume" class="nav-link">履历</a>
+        <a href="#contact" class="nav-link">联系</a>
+      </nav>
+      <!-- 右侧：主题切换 + 移动端菜单按钮 -->
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="切换主题">
+          <i class="fas fa-moon"></i>
+          <i class="fas fa-sun"></i>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="切换菜单">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== Hero 首屏区域 ========== -->
+  <section class="hero" id="hero">
+    <div class="container hero-container">
+      <!-- 背景装饰光效 -->
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <!-- 头像 -->
+        <div class="hero-avatar reveal-up">
+          <div class="avatar-wrapper">
+            <img src="https://avatars.githubusercontent.com/u/1?v=4" alt="头像" />
+          </div>
+        </div>
+        <!-- 问候语 -->
+        <p class="hero-greeting reveal-up">你好，我是</p>
+        <!-- 姓名 -->
+        <h1 class="hero-title reveal-up">
+          <span class="gradient-text">张三</span>
+        </h1>
+        <!-- 职位描述 -->
+        <p class="hero-subtitle reveal-up">全栈开发工程师 · UI/UX 设计师</p>
+        <!-- 详细介绍 -->
+        <p class="hero-description reveal-up">
+          专注构建美观、高性能的 Web 应用。擅长 React、Vue、Node.js 技术栈，
+          热衷于创造流畅优雅的用户体验。
+        </p>
+        <!-- CTA 按钮组 -->
+        <div class="hero-actions reveal-up">
+          <a href="#projects" class="btn btn-primary">
+            <span>查看项目</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <span>联系我</span>
+          </a>
+        </div>
+        <!-- 社交链接 -->
+        <div class="hero-socials reveal-up">
+          <a href="https://github.com" target="_blank" class="social-link" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="social-link" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://twitter.com" target="_blank" class="social-link" aria-label="Twitter">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+          <a href="mailto:hello@example.com" class="social-link" aria-label="Email">
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+      <!-- 滚动指示器 -->
+      <div class="scroll-indicator">
+        <div class="scroll-mouse">
+          <div class="scroll-dot"></div>
+        </div>
+        <span>向下滚动</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== About 关于我 ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <!-- 区域标题 -->
+      <div class="section-header reveal-up">
+        <span class="section-tag">关于我</span>
+        <h2 class="section-title">用代码创造价值</h2>
+        <p class="section-desc">热衷于将复杂问题转化为简洁优雅的解决方案</p>
+      </div>
+      <!-- 关于内容布局：文本 + 数据统计 -->
+      <div class="about-grid">
+        <div class="about-text reveal-up">
+          <p>
+            我是一名拥有 5 年经验的全栈开发工程师，擅长从零构建完整的 Web 应用。
+            在过去的工作中，我主导了多个高并发、高可用项目的架构设计与开发，
+            涵盖电商、社交、企业服务等领域。
+          </p>
+          <p>
+            我相信好的代码不仅是功能实现，更是艺术与工程的结合。
+            我追求简洁、可维护的代码风格，注重用户体验和性能优化。
+            工作之余，我喜欢参与开源项目，探索前沿技术。
+          </p>
+          <p>
+            目前我在杭州一家科技公司担任高级前端工程师，
+            负责核心产品的前端架构设计和团队技术指导。
+          </p>
+        </div>
+        <!-- 数据统计卡片 -->
+        <div class="about-stats reveal-up">
+          <div class="stat-card glass">
+            <span class="stat-number" data-count="5">0</span>
+            <span class="stat-label">年经验</span>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-number" data-count="30">0</span>
+            <span class="stat-label">完成项目</span>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-number" data-count="15">0</span>
+            <span class="stat-label">合作客户</span>
+          </div>
+          <div class="stat-card glass">
+            <span class="stat-number" data-count="99">0</span>
+            <span class="stat-label">% 满意度</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Skills 技能专长 ========== -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <!-- 区域标题 -->
+      <div class="section-header reveal-up">
+        <span class="section-tag">技能栈</span>
+        <h2 class="section-title">技术能力</h2>
+        <p class="section-desc">多年沉淀的技术广度与深度</p>
+      </div>
+      <!-- 技能分类网格 -->
+      <div class="skills-grid">
+        <!-- 前端 -->
+        <div class="skill-category glass reveal-up">
+          <div class="skill-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>前端开发</h3>
+          <div class="skill-items">
+            <span class="skill-tag">HTML5 / CSS3</span>
+            <span class="skill-tag">JavaScript / TypeScript</span>
+            <span class="skill-tag">React / Next.js</span>
+            <span class="skill-tag">Vue / Nuxt</span>
+            <span class="skill-tag">Tailwind CSS</span>
+            <span class="skill-tag">Three.js</span>
+          </div>
+        </div>
+        <!-- 后端 -->
+        <div class="skill-category glass reveal-up">
+          <div class="skill-icon">
+            <i class="fas fa-server"></i>
+          </div>
+          <h3>后端开发</h3>
+          <div class="skill-items">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Python / Django</span>
+            <span class="skill-tag">Go</span>
+            <span class="skill-tag">RESTful / GraphQL</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB</span>
+          </div>
+        </div>
+        <!-- DevOps -->
+        <div class="skill-category glass reveal-up">
+          <div class="skill-icon">
+            <i class="fas fa-cloud"></i>
+          </div>
+          <h3>DevOps & 工具</h3>
+          <div class="skill-items">
+            <span class="skill-tag">Docker / K8s</span>
+            <span class="skill-tag">AWS / GCP</span>
+            <span class="skill-tag">CI/CD</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Nginx</span>
+          </div>
+        </div>
+        <!-- 设计 -->
+        <div class="skill-category glass reveal-up">
+          <div class="skill-icon">
+            <i class="fas fa-paint-brush"></i>
+          </div>
+          <h3>设计能力</h3>
+          <div class="skill-items">
+            <span class="skill-tag">Figma</span>
+            <span class="skill-tag">UI/UX 设计</span>
+            <span class="skill-tag">交互动画</span>
+            <span class="skill-tag">响应式设计</span>
+            <span class="skill-tag">设计系统</span>
+            <span class="skill-tag">Framer Motion</span>
+          </div>
+        </div>
+      </div>
+      <!-- 技能进度条 -->
+      <div class="skills-bar-section reveal-up">
+        <h3>核心技能熟练度</h3>
+        <div class="skills-bars">
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span>React / Next.js</span>
+              <span class="skill-percent">95%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="95"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span>Node.js</span>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="88"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span>TypeScript</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span>Docker / DevOps</span>
+              <span class="skill-percent">78%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="78"></div>
+            </div>
+          </div>
+          <div class="skill-bar-item">
+            <div class="skill-bar-header">
+              <span>UI/UX 设计</span>
+              <span class="skill-percent">82%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="82"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Projects 项目展示 ========== -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <!-- 区域标题 -->
+      <div class="section-header reveal-up">
+        <span class="section-tag">作品集</span>
+        <h2 class="section-title">精选项目</h2>
+        <p class="section-desc">每个项目都倾注了我对品质的追求</p>
+      </div>
+      <!-- 项目筛选标签 -->
+      <div class="project-filters reveal-up">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="frontend">前端</button>
+        <button class="filter-btn" data-filter="fullstack">全栈</button>
+        <button class="filter-btn" data-filter="design">设计</button>
+      </div>
+      <!-- 项目卡片网格 -->
+      <div class="projects-grid" id="projectsGrid">
+        <!-- 项目 1：电商平台（全栈） -->
+        <div class="project-card glass reveal-up" data-category="fullstack">
+          <div class="project-media">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80" alt="电商平台项目截图" loading="lazy" />
+            <div class="project-overlay">
+              <a href="https://github.com" target="_blank" class="project-btn" title="查看源码">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" class="project-btn" title="在线演示">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">全栈</span>
+            <h3>电商管理平台</h3>
+            <p>一个功能完整的电商后台管理系统，支持商品管理、订单处理、数据看板等功能。</p>
+            <div class="project-techs">
+              <span>React</span><span>Node.js</span><span>PostgreSQL</span><span>Docker</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com" target="_blank"><i class="fab fa-github"></i> 源码</a>
+              <a href="https://example.com" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 项目 2：创意官网（前端） -->
+        <div class="project-card glass reveal-up" data-category="frontend">
+          <div class="project-media">
+            <video src="https://www.w3schools.com/html/mov_bbb.mp4" muted loop preload="metadata" poster="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80"></video>
+            <div class="project-overlay">
+              <button class="project-btn video-toggle" title="播放/暂停">
+                <i class="fas fa-play"></i>
+              </button>
+              <a href="https://github.com" target="_blank" class="project-btn" title="查看源码">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" class="project-btn" title="在线演示">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">前端</span>
+            <h3>创意品牌官网</h3>
+            <p>为创意机构打造的品牌展示网站，包含丰富的交互动画和视觉特效。</p>
+            <div class="project-techs">
+              <span>Next.js</span><span>Three.js</span><span>GSAP</span><span>Tailwind</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com" target="_blank"><i class="fab fa-github"></i> 源码</a>
+              <a href="https://example.com" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 项目 3：SaaS 仪表盘（全栈） -->
+        <div class="project-card glass reveal-up" data-category="fullstack">
+          <div class="project-media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="SaaS 仪表盘截图" loading="lazy" />
+            <div class="project-overlay">
+              <a href="https://github.com" target="_blank" class="project-btn" title="查看源码">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" class="project-btn" title="在线演示">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">全栈</span>
+            <h3>SaaS 分析仪表盘</h3>
+            <p>实时数据分析仪表盘，支持多维度数据可视化、自定义报告和团队协作。</p>
+            <div class="project-techs">
+              <span>Vue 3</span><span>D3.js</span><span>WebSocket</span><span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com" target="_blank"><i class="fab fa-github"></i> 源码</a>
+              <a href="https://example.com" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 项目 4：移动端 UI 设计（设计） -->
+        <div class="project-card glass reveal-up" data-category="design">
+          <div class="project-media">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80" alt="移动端设计稿" loading="lazy" />
+            <div class="project-overlay">
+              <a href="https://github.com" target="_blank" class="project-btn" title="查看源码">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" class="project-btn" title="在线演示">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">设计</span>
+            <h3>金融 App UI 设计</h3>
+            <p>一套完整的移动端金融应用界面设计，包含 30+ 页面和完整的交互原型。</p>
+            <div class="project-techs">
+              <span>Figma</span><span>ProtoPie</span><span>设计系统</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com" target="_blank"><i class="fab fa-github"></i> 源码</a>
+              <a href="https://example.com" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 项目 5：实时协作工具（全栈） -->
+        <div class="project-card glass reveal-up" data-category="fullstack">
+          <div class="project-media">
+            <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=600&q=80" alt="协作工具截图" loading="lazy" />
+            <div class="project-overlay">
+              <a href="https://github.com" target="_blank" class="project-btn" title="查看源码">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" class="project-btn" title="在线演示">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">全栈</span>
+            <h3>实时协作白板</h3>
+            <p>基于 WebSocket 的多人实时协作白板，支持绘图、便签、文件共享。</p>
+            <div class="project-techs">
+              <span>React</span><span>Socket.io</span><span>Canvas</span><span>Redis</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com" target="_blank"><i class="fab fa-github"></i> 源码</a>
+              <a href="https://example.com" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 项目 6：个人博客（前端） -->
+        <div class="project-card glass reveal-up" data-category="frontend">
+          <div class="project-media">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&q=80" alt="博客截图" loading="lazy" />
+            <div class="project-overlay">
+              <a href="https://github.com" target="_blank" class="project-btn" title="查看源码">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://example.com" target="_blank" class="project-btn" title="在线演示">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">前端</span>
+            <h3>技术博客</h3>
+            <p>一个静态技术博客，支持 Markdown 渲染、标签分类和全文搜索。</p>
+            <div class="project-techs">
+              <span>Gatsby</span><span>MDX</span><span>GraphQL</span><span>Netlify</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com" target="_blank"><i class="fab fa-github"></i> 源码</a>
+              <a href="https://example.com" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Resume 履历 ========== -->
+  <section class="section resume" id="resume">
+    <div class="container">
+      <!-- 区域标题 -->
+      <div class="section-header reveal-up">
+        <span class="section-tag">履历</span>
+        <h2 class="section-title">工作经历</h2>
+        <p class="section-desc">持续学习，不断成长</p>
+      </div>
+      <!-- 时间线布局 -->
+      <div class="timeline">
+        <!-- 工作经历 1 -->
+        <div class="timeline-item reveal-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2023 - 至今</div>
+          <div class="timeline-content glass">
+            <h3>高级前端工程师</h3>
+            <h4>杭州科技有限公司</h4>
+            <p>负责核心产品前端架构设计，带领 5 人前端团队。推动微前端架构落地，提升开发效率 40%。</p>
+            <div class="timeline-techs">
+              <span>React</span><span>Micro Frontend</span><span>TypeScript</span>
+            </div>
+          </div>
+        </div>
+        <!-- 工作经历 2 -->
+        <div class="timeline-item reveal-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2021 - 2023</div>
+          <div class="timeline-content glass">
+            <h3>全栈开发工程师</h3>
+            <h4>上海互联网有限公司</h4>
+            <p>参与公司核心电商平台开发，负责订单系统和支付模块。日活用户超 50 万。</p>
+            <div class="timeline-techs">
+              <span>Vue</span><span>Node.js</span><span>MongoDB</span>
+            </div>
+          </div>
+        </div>
+        <!-- 工作经历 3 -->
+        <div class="timeline-item reveal-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2020 - 2021</div>
+          <div class="timeline-content glass">
+            <h3>前端开发工程师</h3>
+            <h4>深圳创业科技有限公司</h4>
+            <p>从零搭建公司官网和管理系统，独立完成前端技术选型和架构设计。</p>
+            <div class="timeline-techs">
+              <span>React</span><span>Ant Design</span><span>Docker</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 下载简历按钮 -->
+      <div class="resume-download reveal-up">
+        <a href="#" class="btn btn-primary" onclick="alert('简历下载功能示例 - 实际部署时可替换为真实简历文件')">
+          <i class="fas fa-download"></i>
+          <span>下载简历 (PDF)</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Contact 联系我 ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <!-- 区域标题 -->
+      <div class="section-header reveal-up">
+        <span class="section-tag">联系</span>
+        <h2 class="section-title">保持联系</h2>
+        <p class="section-desc">有合作意向或想法？欢迎随时联系</p>
+      </div>
+      <!-- 联系布局：信息 + 表单 -->
+      <div class="contact-grid">
+        <!-- 联系信息 -->
+        <div class="contact-info reveal-up">
+          <div class="contact-item glass">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>邮箱</h4>
+              <a href="mailto:hello@example.com">hello@example.com</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>位置</h4>
+              <p>中国 · 杭州</p>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <i class="fab fa-github"></i>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com" target="_blank">github.com/zhangsan</a>
+            </div>
+          </div>
+          <div class="contact-item glass">
+            <i class="fab fa-linkedin-in"></i>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://linkedin.com" target="_blank">linkedin.com/in/zhangsan</a>
+            </div>
+          </div>
+        </div>
+        <!-- 联系表单 -->
+        <form class="contact-form glass reveal-up" id="contactForm">
+          <div class="form-group">
+            <label for="name">姓名</label>
+            <input type="text" id="name" name="name" placeholder="你的姓名" required />
+          </div>
+          <div class="form-group">
+            <label for="email">邮箱</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">主题</label>
+            <input type="text" id="subject" name="subject" placeholder="合作 / 咨询 / 其他" />
+          </div>
+          <div class="form-group">
+            <label for="message">消息</label>
+            <textarea id="message" name="message" rows="5" placeholder="写下你想说的话..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <span>发送消息</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p>&copy; 2026 张三. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== 返回顶部按钮 ========== -->
+  <button class="back-to-top" id="backToTop" aria-label="返回顶部">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- ========== 引入 JavaScript ========== -->
+  <script src="script.js"></script>
+</body>
+</html>
